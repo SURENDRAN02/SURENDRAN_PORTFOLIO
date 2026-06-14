@@ -1107,6 +1107,7 @@
   </section>
 
   <!-- ===== EXPERIENCE ===== -->
+
   <section id="experience">
     <div class="section-header reveal">
       <div class="section-num">// 02</div>
@@ -1247,7 +1248,7 @@
     </div>
   </section>
 
-  <!-- ===== CONTACT ===== -->
+  <!--  CONTACT  -->
   <section id="contact">
     <div class="section-header reveal">
       <div class="section-num">// 04</div>
@@ -1308,7 +1309,7 @@
 </footer>
 
 <script>
-// ===== CURSOR =====
+//  CURSOR 
 const cur = document.getElementById('cursor');
 document.addEventListener('mousemove', e => {
   cur.style.left = e.clientX + 'px';
@@ -1317,7 +1318,7 @@ document.addEventListener('mousemove', e => {
 document.addEventListener('mousedown', () => cur.style.transform = 'translate(-50%,-50%) scale(0.7)');
 document.addEventListener('mouseup', () => cur.style.transform = 'translate(-50%,-50%) scale(1)');
 
-// ===== CLOCK =====
+// CLOCK 
 function updateClock() {
   const now = new Date();
   const t = [now.getHours(), now.getMinutes(), now.getSeconds()]
@@ -1328,7 +1329,7 @@ function updateClock() {
 updateClock();
 setInterval(updateClock, 1000);
 
-// ===== BIOS BOOT =====
+// BIOS BOOT 
 const biosLines = [
   { text: 'SG-BIOS v2.4.0 (C) 2024 SURENDRAN_SYSTEMS', cls: 'bios-green' },
   { text: '', cls: '' },
@@ -1407,7 +1408,7 @@ function runBios() {
 document.addEventListener('keydown', () => { if (!biosSkipped) skipBios(); });
 runBios();
 
-// ===== TERMINAL TYPING =====
+// TERMINAL TYPING 
 const termSequences = [
   {
     cmd: 'whoami',
@@ -1495,7 +1496,7 @@ function startTyping() {
   runSeq();
 }
 
-// ===== SCROLL REVEAL =====
+//  SCROLL REVEAL 
 const reveals = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(e => {
@@ -1518,7 +1519,7 @@ function animateBars() {
   });
 }
 
-// ===== CONTACT TERMINAL =====
+//  CONTACT TERMINAL 
 const contactCommands = {
   help: () => [
     { cls: 's', t: 'Available commands:' },
